@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file>Peppa.png</file>
+  </qresource>
+</RCC>
